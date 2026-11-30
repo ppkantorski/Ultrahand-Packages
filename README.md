@@ -1,4 +1,4 @@
-# Ultrahand Packages
+# ☆ Ultrahand Packages
 
 > A comprehensive list of known [Ultrahand Overlay](https://github.com/ppkantorski/Ultrahand-Overlay) packages for the Nintendo Switch.
 
