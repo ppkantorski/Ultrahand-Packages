@@ -10,12 +10,12 @@
 
 | Package | Description | Creator(s) |
 |---------|-------------|------------|
-| [AIO Customizer](https://github.com/GordyMcGarka/AIO-Customizer) | Customize Hekate/Nyx and Ultrahand — boot logos, boot sounds, splashscreens, and themes. | [GordyMcGarka](https://github.com/GordyMcGarka) |
+| [AIO Customizer](https://github.com/GordyMcGarka/AIO-Customizer) | Customize Hekate/Nyx and Ultrahand (boot logos, boot sounds, splashscreens, and themes). | [GordyMcGarka](https://github.com/GordyMcGarka) |
 | [Alchemist](https://github.com/ppkantorski/Alchemist) | Manage and convert mods on the Nintendo Switch. | [ppkantorski](https://github.com/ppkantorski) |
-| [Lightning](https://github.com/mollyvita/Lightning) | Manage charging amperage — especially useful for consoles with modified batteries to enable faster charging. | [mollyvita](https://github.com/mollyvita) |
+| [Lightning](https://github.com/mollyvita/Lightning) | Manage charging amperage, especially useful for consoles with modified batteries to enable faster charging. | [mollyvita](https://github.com/mollyvita) |
 | [Memory Kit](https://github.com/ppkantorski/Memory-Kit) | Manipulate various memory settings for Atmosphere and Ultrahand. | [ppkantorski](https://github.com/ppkantorski) |
 | [HOC Toolkit](https://github.com/ppkantorski/HOC_Toolkit) | An Ultrahand package for advanced overclocking configuration on the Nintendo Switch, built specifically for Horizon OC. It provides a full interface for tuning RAM, CPU, GPU, and SoC parameters stored in the hoc.kip kernel patch directly. | [ppkantorski](https://github.com/ppkantorski), [halop](https://github.com/halop), [NaGaa95](https://github.com/NaGaa95) |
-| [OC Switchcraft EOS](https://github.com/halop/OC_Toolkit) | The most up-to-date OC Toolkit fork for Switchcraft / EOS — adjust clock speeds, voltages, and timings. (DEPRECATED) | [ppkantorski](https://github.com/ppkantorski), [halop](https://github.com/halop) |
+| [OC Switchcraft EOS](https://github.com/halop/OC_Toolkit) | The most up-to-date OC Toolkit fork for Switchcraft / EOS. Adjust clock speeds, voltages, and timings. (DEPRECATED) | [ppkantorski](https://github.com/ppkantorski), [halop](https://github.com/halop) |
 
 ---
 
