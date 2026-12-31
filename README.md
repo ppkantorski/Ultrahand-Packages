@@ -16,6 +16,8 @@
 | [Memory Kit](https://github.com/ppkantorski/Memory-Kit) | Manipulate various memory settings for Atmosphere and Ultrahand. | [ppkantorski](https://github.com/ppkantorski) |
 | [HOC Toolkit](https://github.com/ppkantorski/HOC-Toolkit) | An Ultrahand package for advanced overclocking configuration on the Nintendo Switch, built specifically for Horizon OC. It provides a full interface for tuning RAM, CPU, GPU, and SoC parameters stored in the hoc.kip kernel patch directly. | [ppkantorski](https://github.com/ppkantorski), [halop](https://github.com/halop), [NaGaa95](https://github.com/NaGaa95) |
 | [OC Switchcraft EOS](https://github.com/halop/OC_Toolkit) | The most up-to-date OC Toolkit fork for Switchcraft / EOS. Adjust clock speeds, voltages, and timings. (DEPRECATED) | [ppkantorski](https://github.com/ppkantorski), [halop](https://github.com/halop) |
+| [WarmSwitch](https://github.com/hpr/warmswitch) | Red-shift color temperature adjustment (aka Night Light, Night Mode, Night Shift) for Switch 2. Reduces blue light which can help with eye strain or post-concussive symptoms. | [hpr](https://github.com/hpr) |
+
 
 ---
 
